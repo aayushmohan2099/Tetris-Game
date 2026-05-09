@@ -1,0 +1,35 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+
+# Dependencies
+node_modules/
+
+# Build and Release Folders (CRITICAL)
+dist/
+dist-ssr/
+release/
+out/
+build/
+
+# Heavy Binaries and Archives
+*.exe
+*.dll
+*.pak
+*.bin
+*.dat
+*.zip
+*.7z
+*.rar
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
