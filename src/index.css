@@ -1,0 +1,57 @@
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Space+Grotesk:wght@400;700&display=swap');
+@import './styles/tokens.css';
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: var(--font-body);
+  background-color: var(--color-void);
+  color: var(--color-bone);
+  overflow: hidden; /* Prevent scrollbars */
+  user-select: none;
+}
+
+#root {
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Animations */
+@keyframes driftDown {
+  0% { transform: translateY(-10vh) rotate(0deg); }
+  100% { transform: translateY(110vh) rotate(360deg); }
+}
+
+@keyframes flash {
+  0%, 100% { opacity: 1; }
+  50% { opacity: 0.5; }
+}
+
+button {
+  font-family: var(--font-display);
+  background: none;
+  border: 2px solid var(--color-mist);
+  color: var(--color-bone);
+  padding: 12px 24px;
+  cursor: pointer;
+  transition: all 0.2s ease;
+  font-size: var(--text-hud-label);
+}
+
+button:hover {
+  border-color: var(--color-signal);
+  color: var(--color-signal);
+  box-shadow: 0 0 10px rgba(94, 234, 212, 0.3);
+  transform: scale(1.05);
+}
+
+button:active {
+  transform: scale(0.95);
+}
