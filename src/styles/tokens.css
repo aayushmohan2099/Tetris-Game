@@ -1,0 +1,29 @@
+:root {
+  /* Base palette */
+  --color-void:   #0B0E1A;  /* primary background — deep navy-black, not pure black */
+  --color-panel:  #141A2C;  /* HUD / card surfaces */
+  --color-grid:   #232A42;  /* board gridlines */
+  --color-mist:   #6B7394;  /* secondary text */
+  --color-bone:   #ECEEF5;  /* primary text */
+  --color-signal: #5EEAD4;  /* interactive accent — buttons, focus rings, title glow */
+  --color-ember:  #FF6B5B;  /* reserved for game-over / danger / combo emphasis only */
+
+  /* Gameplay piece colors — standard tetromino palette, do not use elsewhere */
+  --piece-i: #31C7EF;
+  --piece-o: #F7D308;
+  --piece-t: #AD4DC4;
+  --piece-s: #42C76A;
+  --piece-z: #EF4444;
+  --piece-j: #3B5BDB;
+  --piece-l: #F2853B;
+
+  /* Type */
+  --font-display: 'Press Start 2P', monospace;  /* title + key HUD labels, used sparingly */
+  --font-body: 'Space Grotesk', sans-serif;      /* everything else — stays legible at small sizes */
+
+  /* Fluid type scale — these are what make "extremely resizable" actually work */
+  --text-title: clamp(28px, 9vw, 56px);
+  --text-hud-label: clamp(10px, 2.4vw, 14px);
+  --text-hud-value: clamp(16px, 4vw, 24px);
+  --text-body: clamp(12px, 3vw, 16px);
+}
