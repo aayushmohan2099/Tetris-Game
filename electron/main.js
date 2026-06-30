@@ -13,7 +13,7 @@ function createWindow() {
     resizable: true,
     title: 'Tetris — Privek Creations',
     backgroundColor: '#0B0E1A',
-    icon: path.join(__dirname, '../assets/icon.ico'),
+    icon: path.join(__dirname, '../src/assets/icon.ico'),
     autoHideMenuBar: true,    // remove the default File/Edit/View menu bar
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
